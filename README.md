@@ -58,135 +58,144 @@ I'm particularly interested in building intelligent systems that are measurable,
 
 ## Technical Stack
 
-### Programming Languages
-
-<p>
-  <a href="https://docs.python.org/3/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="40" height="40" alt="Python" title="Python"></a>&nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript" title="JavaScript"></a>&nbsp;
-  <a href="https://html.spec.whatwg.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="40" height="40" alt="HTML5" title="HTML5"></a>&nbsp;
-  <a href="https://www.w3.org/Style/CSS/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="40" height="40" alt="CSS3" title="CSS3"></a>
-</p>
-
-[SQL](https://www.postgresql.org/docs/current/sql.html)
-
-### Machine Learning & Deep Learning
-
-<p>
-  <a href="https://scikit-learn.org/stable/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" width="40" height="40" alt="scikit-learn" title="scikit-learn"></a>&nbsp;
-  <a href="https://www.tensorflow.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" width="40" height="40" alt="TensorFlow" title="TensorFlow"></a>&nbsp;
-  <a href="https://keras.io/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/keras/keras-original.svg" width="40" height="40" alt="Keras" title="Keras"></a>&nbsp;
-  <a href="https://docs.pytorch.org/docs/stable/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" width="40" height="40" alt="PyTorch" title="PyTorch"></a>&nbsp;
-  <a href="https://docs.opencv.org/4.x/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opencv/opencv-original.svg" width="40" height="40" alt="OpenCV" title="OpenCV"></a>&nbsp;
-  <a href="https://docs.ultralytics.com/"><img src="https://cdn.simpleicons.org/ultralytics/00A3FF" width="40" height="40" alt="Ultralytics YOLO" title="Ultralytics YOLO"></a>
-</p>
-
-[XGBoost](https://xgboost.readthedocs.io/en/stable/) ·
-[LightGBM](https://lightgbm.readthedocs.io/en/stable/) ·
-[CatBoost](https://catboost.ai/docs/en/) ·
-[LiteRT / TFLite](https://ai.google.dev/edge/litert) ·
-[SHAP](https://shap.readthedocs.io/en/latest/) ·
-[torchvision](https://docs.pytorch.org/vision/stable/) ·
-[Librosa](https://librosa.org/doc/latest/index.html)
-
-### Generative AI, Agentic AI & Retrieval
-
-<p>
-  <a href="https://docs.langchain.com/oss/python/langchain/overview"><img src="https://cdn.simpleicons.org/langchain/1C9B87" width="40" height="40" alt="LangChain" title="LangChain"></a>&nbsp;
-  <a href="https://docs.langchain.com/oss/python/langgraph/overview"><img src="https://cdn.simpleicons.org/langgraph/1C9B87" width="40" height="40" alt="LangGraph" title="LangGraph"></a>&nbsp;
-  <a href="https://docs.ollama.com/"><img src="https://cdn.simpleicons.org/ollama/888888" width="40" height="40" alt="Ollama" title="Ollama"></a>&nbsp;
-  <a href="https://huggingface.co/docs"><img src="https://cdn.simpleicons.org/huggingface/FFD21E" width="40" height="40" alt="Hugging Face" title="Hugging Face"></a>
-</p>
-
-[FAISS](https://faiss.ai/) ·
-[ChromaDB](https://docs.trychroma.com/) ·
-[Sentence Transformers](https://sbert.net/) ·
-[NLTK](https://www.nltk.org/) ·
-[TF-IDF](https://scikit-learn.org/stable/modules/generated/sklearn.feature_extraction.text.TfidfVectorizer.html)
-
-**LLM Provider Integrations**
-
-<p>
-  <a href="https://platform.openai.com/docs/overview"><img src="https://img.shields.io/badge/OpenAI-253549?style=flat-square&amp;logo=openai&amp;logoColor=white" alt="OpenAI"></a>
-  <a href="https://ai.google.dev/gemini-api/docs"><img src="https://img.shields.io/badge/Gemini-4285F4?style=flat-square&amp;logo=googlegemini&amp;logoColor=white" alt="Gemini"></a>
-  <a href="https://platform.claude.com/docs/en/intro"><img src="https://img.shields.io/badge/Anthropic-D97757?style=flat-square&amp;logo=anthropic&amp;logoColor=white" alt="Anthropic"></a>
-  <a href="https://console.groq.com/docs/overview"><img src="https://img.shields.io/badge/Groq-F55036?style=flat-square&amp;logo=groq&amp;logoColor=white" alt="Groq"></a>
-</p>
-
-### Data Science & Business Intelligence
-
-<p>
-  <a href="https://numpy.org/doc/stable/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="40" height="40" alt="NumPy" title="NumPy"></a>&nbsp;
-  <a href="https://pandas.pydata.org/docs/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="40" height="40" alt="pandas" title="pandas"></a>&nbsp;
-  <a href="https://matplotlib.org/stable/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" width="40" height="40" alt="Matplotlib" title="Matplotlib"></a>&nbsp;
-  <a href="https://docs.scipy.org/doc/scipy/"><img src="https://cdn.simpleicons.org/scipy/8CAAE6" width="40" height="40" alt="SciPy" title="SciPy"></a>&nbsp;
-  <a href="https://plotly.com/python/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/plotly/plotly-original.svg" width="40" height="40" alt="Plotly" title="Plotly"></a>&nbsp;
-  <a href="https://docs.jupyter.org/en/latest/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" width="40" height="40" alt="Jupyter" title="Jupyter"></a>
-</p>
-
-[Seaborn](https://seaborn.pydata.org/) ·
-[Power BI](https://learn.microsoft.com/en-us/power-bi/) ·
-[OpenPyXL](https://openpyxl.readthedocs.io/en/stable/) ·
-[Pillow](https://pillow.readthedocs.io/en/stable/)
-
-### Backend & Frontend Engineering
-
-<p>
-  <a href="https://fastapi.tiangolo.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="40" height="40" alt="FastAPI" title="FastAPI"></a>&nbsp;
-  <a href="https://flask.palletsprojects.com/en/stable/"><img src="https://cdn.simpleicons.org/flask/888888" width="40" height="40" alt="Flask" title="Flask"></a>&nbsp;
-  <a href="https://docs.streamlit.io/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/streamlit/streamlit-original.svg" width="40" height="40" alt="Streamlit" title="Streamlit"></a>&nbsp;
-  <a href="https://react.dev/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="40" height="40" alt="React" title="React"></a>&nbsp;
-  <a href="https://nextjs.org/docs"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" width="40" height="40" alt="Next.js" title="Next.js"></a>&nbsp;
-  <a href="https://tailwindcss.com/docs"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="40" height="40" alt="Tailwind CSS" title="Tailwind CSS"></a>&nbsp;
-  <a href="https://nodejs.org/api/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="40" height="40" alt="Node.js" title="Node.js"></a>&nbsp;
-  <a href="https://docs.pydantic.dev/latest/"><img src="https://cdn.simpleicons.org/pydantic/E92063" width="40" height="40" alt="Pydantic" title="Pydantic"></a>
-</p>
-
-[Uvicorn](https://www.uvicorn.org/) ·
-[REST APIs](https://developer.mozilla.org/en-US/docs/Glossary/REST) ·
-[JWT](https://jwt.io/) ·
-[Requests](https://requests.readthedocs.io/en/latest/) ·
-[Twilio](https://www.twilio.com/docs) ·
-[SendGrid](https://www.twilio.com/docs/sendgrid)
-
-### Databases & Data Engineering
-
-<p>
-  <a href="https://www.sqlite.org/docs.html"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="40" height="40" alt="SQLite" title="SQLite"></a>&nbsp;
-  <a href="https://www.postgresql.org/docs/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="40" height="40" alt="PostgreSQL" title="PostgreSQL"></a>&nbsp;
-  <a href="https://docs.sqlalchemy.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlalchemy/sqlalchemy-original.svg" width="40" height="40" alt="SQLAlchemy" title="SQLAlchemy"></a>
-</p>
-
-**Concepts:** Relational databases, database schemas, joins, CTEs, window functions, CRUD operations, data pipelines, and data validation.
-
-### MLOps, Deployment & Software Engineering
-
-<p>
-  <a href="https://mlflow.org/docs/latest/"><img src="https://cdn.simpleicons.org/mlflow/0194E2" width="40" height="40" alt="MLflow" title="MLflow"></a>&nbsp;
-  <a href="https://docs.docker.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="40" height="40" alt="Docker" title="Docker"></a>&nbsp;
-  <a href="https://git-scm.com/docs"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="40" height="40" alt="Git" title="Git"></a>&nbsp;
-  <a href="https://docs.pytest.org/en/stable/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytest/pytest-original.svg" width="40" height="40" alt="pytest" title="pytest"></a>&nbsp;
-  <a href="https://vercel.com/docs"><img src="https://cdn.simpleicons.org/vercel/888888" width="40" height="40" alt="Vercel" title="Vercel"></a>&nbsp;
-  <a href="https://render.com/docs"><img src="https://cdn.simpleicons.org/render/46E3B7" width="40" height="40" alt="Render" title="Render"></a>&nbsp;
-  <a href="https://docs.github.com/en/pages"><img src="https://cdn.simpleicons.org/githubpages/888888" width="40" height="40" alt="GitHub Pages" title="GitHub Pages"></a>
-</p>
-
-[Joblib](https://joblib.readthedocs.io/en/latest/) ·
-[YAML](https://yaml.org/) ·
-[Streamlit Community Cloud](https://docs.streamlit.io/deploy/streamlit-community-cloud)
-
-## Engineering Approach
-
-I prioritize understanding the problem, selecting appropriate baselines, conducting reproducible experiments, and evaluating models beyond accuracy. I focus on data quality, error analysis, inference efficiency, maintainable architecture, automated testing, and transparent reporting of results and limitations.
-
-My goal is to build AI systems that deliver measurable value rather than simply demonstrate algorithms.
+<table>
+  <tr>
+    <td><strong>Programming</strong></td>
+    <td>
+      <a href="https://docs.python.org/3/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="18" alt="Python"> Python</a> &nbsp;
+      <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" height="18" alt="JavaScript"> JavaScript</a> &nbsp;
+      <a href="https://html.spec.whatwg.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" height="18" alt="HTML5"> HTML5</a> &nbsp;
+      <a href="https://www.w3.org/Style/CSS/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" height="18" alt="CSS3"> CSS3</a> &nbsp;
+      <a href="https://www.postgresql.org/docs/current/sql.html"><img src="https://api.iconify.design/mdi/database.svg?color=%236CB6FF" height="18" alt="SQL"> SQL</a>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Machine Learning</strong></td>
+    <td>
+      <a href="https://scikit-learn.org/stable/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" height="18" alt="scikit-learn"> scikit-learn</a> &nbsp;
+      <a href="https://xgboost.readthedocs.io/en/stable/"><img src="https://xgboost.ai/images/logo/xgboost-logo-trimmed.png" height="18" alt="XGBoost"> XGBoost</a> &nbsp;
+      <a href="https://lightgbm.readthedocs.io/en/stable/"><img src="https://raw.githubusercontent.com/lightgbm-org/LightGBM/main/docs/logo/LightGBM_logo_black_text.svg" height="18" alt="LightGBM"> LightGBM</a> &nbsp;
+      <a href="https://catboost.ai/docs/en/"><img src="https://storage.mds.yandex.net/get-devtools-opensource/250854/catboost-logo.png" height="18" alt="CatBoost"> CatBoost</a> &nbsp;
+      <a href="https://shap.readthedocs.io/en/latest/"><img src="https://api.iconify.design/mdi/chart-bar.svg?color=%23EC4899" height="18" alt="SHAP"> SHAP</a>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Deep Learning &amp; Vision</strong></td>
+    <td>
+      <a href="https://www.tensorflow.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" height="18" alt="TensorFlow"> TensorFlow</a> &nbsp;
+      <a href="https://keras.io/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/keras/keras-original.svg" height="18" alt="Keras"> Keras</a> &nbsp;
+      <a href="https://docs.pytorch.org/docs/stable/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" height="18" alt="PyTorch"> PyTorch</a> &nbsp;
+      <a href="https://docs.opencv.org/4.x/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opencv/opencv-original.svg" height="18" alt="OpenCV"> OpenCV</a> &nbsp;
+      <a href="https://docs.ultralytics.com/"><img src="https://cdn.simpleicons.org/ultralytics/00A3FF" height="18" alt="YOLO"> YOLO</a> &nbsp;
+      <a href="https://ai.google.dev/edge/litert"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" height="18" alt="LiteRT"> LiteRT / TFLite</a> &nbsp;
+      <a href="https://docs.pytorch.org/vision/stable/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" height="18" alt="torchvision"> torchvision</a> &nbsp;
+      <a href="https://librosa.org/doc/latest/index.html"><img src="https://api.iconify.design/mdi/waveform.svg?color=%23CC4878" height="18" alt="Librosa"> Librosa</a>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Generative AI &amp; Agents</strong></td>
+    <td>
+      <a href="https://docs.langchain.com/oss/python/langchain/overview"><img src="https://cdn.simpleicons.org/langchain/1C9B87" height="18" alt="LangChain"> LangChain</a> &nbsp;
+      <a href="https://docs.langchain.com/oss/python/langgraph/overview"><img src="https://cdn.simpleicons.org/langgraph/1C9B87" height="18" alt="LangGraph"> LangGraph</a> &nbsp;
+      <a href="https://docs.ollama.com/"><img src="https://cdn.simpleicons.org/ollama/888888" height="18" alt="Ollama"> Ollama</a> &nbsp;
+      <a href="https://huggingface.co/docs"><img src="https://cdn.simpleicons.org/huggingface/FFD21E" height="18" alt="Hugging Face"> Hugging Face</a>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>LLM Integrations</strong></td>
+    <td>
+      <a href="https://platform.openai.com/docs/overview"><img src="https://api.iconify.design/logos/openai-icon.svg" height="18" alt="OpenAI"> OpenAI</a> &nbsp;
+      <a href="https://ai.google.dev/gemini-api/docs"><img src="https://cdn.simpleicons.org/googlegemini/4285F4" height="18" alt="Gemini"> Gemini</a> &nbsp;
+      <a href="https://platform.claude.com/docs/en/intro"><img src="https://cdn.simpleicons.org/anthropic/D97757" height="18" alt="Anthropic"> Anthropic</a> &nbsp;
+      <a href="https://console.groq.com/docs/overview"><img src="https://cdn.simpleicons.org/groq/F55036" height="18" alt="Groq"> Groq</a>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>NLP &amp; Retrieval</strong></td>
+    <td>
+      <a href="https://faiss.ai/"><img src="https://api.iconify.design/mdi/vector-polyline.svg?color=%236CB6FF" height="18" alt="FAISS"> FAISS</a> &nbsp;
+      <a href="https://docs.trychroma.com/"><img src="https://user-images.githubusercontent.com/891664/227103090-6624bf7d-9524-4e05-9d2c-c28d5d451481.png" height="18" alt="ChromaDB"> ChromaDB</a> &nbsp;
+      <a href="https://sbert.net/"><img src="https://raw.githubusercontent.com/huggingface/sentence-transformers/main/docs/img/logo.svg" height="18" alt="Sentence Transformers"> Sentence Transformers</a> &nbsp;
+      <a href="https://www.nltk.org/"><img src="https://api.iconify.design/mdi/text.svg?color=%236CB6FF" height="18" alt="NLTK"> NLTK</a> &nbsp;
+      <a href="https://scikit-learn.org/stable/modules/generated/sklearn.feature_extraction.text.TfidfVectorizer.html"><img src="https://api.iconify.design/mdi/file-document-outline.svg?color=%23FFB85C" height="18" alt="TF-IDF"> TF-IDF</a>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Data Science &amp; BI</strong></td>
+    <td>
+      <a href="https://numpy.org/doc/stable/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" height="18" alt="NumPy"> NumPy</a> &nbsp;
+      <a href="https://pandas.pydata.org/docs/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" height="18" alt="pandas"> pandas</a> &nbsp;
+      <a href="https://docs.scipy.org/doc/scipy/"><img src="https://cdn.simpleicons.org/scipy/8CAAE6" height="18" alt="SciPy"> SciPy</a> &nbsp;
+      <a href="https://matplotlib.org/stable/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" height="18" alt="Matplotlib"> Matplotlib</a> &nbsp;
+      <a href="https://seaborn.pydata.org/"><img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" height="18" alt="Seaborn"> Seaborn</a> &nbsp;
+      <a href="https://plotly.com/python/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/plotly/plotly-original.svg" height="18" alt="Plotly"> Plotly</a> &nbsp;
+      <a href="https://learn.microsoft.com/en-us/power-bi/"><img src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/SVG/Power-BI.svg" height="18" alt="Power BI"> Power BI</a> &nbsp;
+      <a href="https://docs.jupyter.org/en/latest/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" height="18" alt="Jupyter"> Jupyter</a> &nbsp;
+      <a href="https://openpyxl.readthedocs.io/en/stable/"><img src="https://api.iconify.design/mdi/file-excel-outline.svg?color=%2321A366" height="18" alt="OpenPyXL"> OpenPyXL</a> &nbsp;
+      <a href="https://pillow.readthedocs.io/en/stable/"><img src="https://media.githubusercontent.com/media/python-pillow/pillow-logo/main/pillow-logo-400x400.png" height="18" alt="Pillow"> Pillow</a>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Web Development</strong></td>
+    <td>
+      <a href="https://fastapi.tiangolo.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" height="18" alt="FastAPI"> FastAPI</a> &nbsp;
+      <a href="https://flask.palletsprojects.com/en/stable/"><img src="https://cdn.simpleicons.org/flask/888888" height="18" alt="Flask"> Flask</a> &nbsp;
+      <a href="https://docs.streamlit.io/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/streamlit/streamlit-original.svg" height="18" alt="Streamlit"> Streamlit</a> &nbsp;
+      <a href="https://react.dev/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" height="18" alt="React"> React</a> &nbsp;
+      <a href="https://nextjs.org/docs"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" height="18" alt="Next.js"> Next.js</a> &nbsp;
+      <a href="https://tailwindcss.com/docs"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" height="18" alt="Tailwind CSS"> Tailwind CSS</a> &nbsp;
+      <a href="https://nodejs.org/api/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" height="18" alt="Node.js"> Node.js</a> &nbsp;
+      <a href="https://docs.pydantic.dev/latest/"><img src="https://cdn.simpleicons.org/pydantic/E92063" height="18" alt="Pydantic"> Pydantic</a> &nbsp;
+      <a href="https://www.uvicorn.org/"><img src="https://api.iconify.design/mdi/server.svg?color=%2352E2CA" height="18" alt="Uvicorn"> Uvicorn</a>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>APIs &amp; Integrations</strong></td>
+    <td>
+      <a href="https://developer.mozilla.org/en-US/docs/Glossary/REST"><img src="https://api.iconify.design/mdi/api.svg?color=%236CB6FF" height="18" alt="REST APIs"> REST APIs</a> &nbsp;
+      <a href="https://jwt.io/"><img src="https://cdn.simpleicons.org/jsonwebtokens/FF4785" height="18" alt="JWT"> JWT</a> &nbsp;
+      <a href="https://requests.readthedocs.io/en/latest/"><img src="https://api.iconify.design/mdi/web.svg?color=%236CB6FF" height="18" alt="Requests"> Requests</a> &nbsp;
+      <a href="https://www.twilio.com/docs"><img src="https://cdn.simpleicons.org/twilio/F22F46" height="18" alt="Twilio"> Twilio</a> &nbsp;
+      <a href="https://www.twilio.com/docs/sendgrid"><img src="https://cdn.simpleicons.org/sendgrid/00B3E3" height="18" alt="SendGrid"> SendGrid</a>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Databases</strong></td>
+    <td>
+      <a href="https://www.sqlite.org/docs.html"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" height="18" alt="SQLite"> SQLite</a> &nbsp;
+      <a href="https://www.postgresql.org/docs/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" height="18" alt="PostgreSQL"> PostgreSQL</a> &nbsp;
+      <a href="https://docs.sqlalchemy.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlalchemy/sqlalchemy-original.svg" height="18" alt="SQLAlchemy"> SQLAlchemy</a>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>MLOps &amp; Testing</strong></td>
+    <td>
+      <a href="https://mlflow.org/docs/latest/"><img src="https://cdn.simpleicons.org/mlflow/0194E2" height="18" alt="MLflow"> MLflow</a> &nbsp;
+      <a href="https://docs.docker.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" height="18" alt="Docker"> Docker</a> &nbsp;
+      <a href="https://git-scm.com/docs"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="18" alt="Git"> Git</a> &nbsp;
+      <a href="https://docs.pytest.org/en/stable/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytest/pytest-original.svg" height="18" alt="pytest"> pytest</a> &nbsp;
+      <a href="https://joblib.readthedocs.io/en/latest/"><img src="https://api.iconify.design/mdi/cog.svg?color=%2386CFFB" height="18" alt="Joblib"> Joblib</a> &nbsp;
+      <a href="https://yaml.org/"><img src="https://cdn.simpleicons.org/yaml/CB171E" height="18" alt="YAML"> YAML</a>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Deployment</strong></td>
+    <td>
+      <a href="https://vercel.com/docs"><img src="https://cdn.simpleicons.org/vercel/888888" height="18" alt="Vercel"> Vercel</a> &nbsp;
+      <a href="https://render.com/docs"><img src="https://cdn.simpleicons.org/render/46E3B7" height="18" alt="Render"> Render</a> &nbsp;
+      <a href="https://docs.github.com/en/pages"><img src="https://cdn.simpleicons.org/githubpages/888888" height="18" alt="GitHub Pages"> GitHub Pages</a> &nbsp;
+      <a href="https://docs.streamlit.io/deploy/streamlit-community-cloud"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/streamlit/streamlit-original.svg" height="18" alt="Streamlit Community Cloud"> Streamlit Cloud</a>
+    </td>
+  </tr>
+</table>
 
 ## Connect
 
-I'm open to AI/ML engineering opportunities, applied AI research, technical collaborations, and open-source contributions.
+Open to AI/ML engineering opportunities, research collaborations, and open-source contributions.
 
 <p>
-  <a href="https://www.linkedin.com/in/13msrajput/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="36" height="36" alt="LinkedIn" title="LinkedIn"></a>&nbsp;&nbsp;
-  <a href="mailto:mohitsinghrajput1307@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="36" height="36" alt="Email" title="Email"></a>&nbsp;&nbsp;
-  <a href="https://www.kaggle.com/13msrajput"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kaggle/kaggle-original.svg" width="36" height="36" alt="Kaggle" title="Kaggle"></a>&nbsp;&nbsp;
-  <a href="https://leetcode.com/u/13msrajput"><img src="https://cdn.simpleicons.org/leetcode/FFA116" width="36" height="36" alt="LeetCode" title="LeetCode"></a>
+  <a href="https://www.linkedin.com/in/13msrajput/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" height="20" alt="LinkedIn"> LinkedIn</a> &nbsp;&nbsp; 
+  <a href="mailto:mohitsinghrajput1307@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" height="20" alt="Email"> Email</a> &nbsp;&nbsp;
+  <a href="https://www.kaggle.com/13msrajput"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kaggle/kaggle-original.svg" height="20" alt="Kaggle"> Kaggle</a> &nbsp;&nbsp;
+  <a href="https://leetcode.com/u/13msrajput"><img src="https://cdn.simpleicons.org/leetcode/FFA116" height="20" alt="LeetCode"> LeetCode</a>
 </p>
