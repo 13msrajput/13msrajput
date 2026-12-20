@@ -194,3 +194,11 @@ Open to AI/ML engineering roles, applied research collaborations, and open-sourc
   <a href="https://www.kaggle.com/13msrajput"><img src="https://img.shields.io/badge/Kaggle-30363D?style=flat&amp;logo=kaggle&amp;logoColor=39C7FA" height="20" alt="Kaggle"></a>
   <a href="https://leetcode.com/u/13msrajput"><img src="https://img.shields.io/badge/LeetCode-30363D?style=flat&amp;logo=leetcode&amp;logoColor=FFA116" height="20" alt="LeetCode"></a>
 </p>
+
+## 3D Contribution Graph
+
+<p align="center">
+  <img src="./assets/contributions-3d.svg" alt="Isometric 3D chart of @13msrajput's GitHub contributions over the last year, with total, best day, daily average and streak statistics" width="100%">
+</p>
+
+<sub>Generated daily from public GitHub contribution data by [a GitHub Actions workflow](.github/workflows/contribution-graph.yml). This is an additional visualization and does not change GitHub's own contribution graph.</sub>
