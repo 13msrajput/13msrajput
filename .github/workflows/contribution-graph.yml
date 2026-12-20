@@ -1,0 +1,69 @@
+name: Update 3D contribution graph
+
+on:
+  schedule:
+    - cron: "17 2 * * *" # every day at 02:17 UTC (off the busy top-of-hour slot)
+  workflow_dispatch: # manual runs from the Actions tab
+
+# Deny everything by default; the single job below asks for the one permission it needs.
+permissions: {}
+
+# Never run two updates at once, and never cancel one that is mid-push.
+concurrency:
+  group: contribution-graph
+  cancel-in-progress: false
+
+jobs:
+  update-graph:
+    name: Generate and publish graph
+    # Only run in the profile repository (<owner>/<owner>), never in forks or other repos.
+    if: github.repository == format('{0}/{0}', github.repository_owner)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write # push the regenerated SVG with the built-in GITHUB_TOKEN
+    env:
+      PROFILE_USER: ${{ github.repository_owner }}
+      SVG_PATH: assets/contributions-3d.svg
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 1
+          persist-credentials: true # required for the push step below
+
+      - name: Check Python version
+        run: |
+          python3 --version
+          python3 -c 'import sys; assert sys.version_info >= (3, 12), "Python 3.12+ required"'
+
+      - name: Run tests
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Generate graph
+        run: python3 scripts/generate_contributions.py --user "$PROFILE_USER" --output "$SVG_PATH"
+
+      - name: Validate generated SVG
+        run: python3 scripts/generate_contributions.py --validate "$SVG_PATH"
+
+      - name: Commit and push if the graph changed
+        run: |
+          if [ -z "$(git status --porcelain -- "$SVG_PATH")" ]; then
+            echo "Graph is already up to date; nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "$SVG_PATH"
+          git commit -m "chore: update 3D contribution graph [skip ci]"
+          git push origin "HEAD:refs/heads/${GITHUB_REF_NAME}"
+
+      - name: Explain failure
+        if: failure()
+        run: |
+          {
+            echo "### 3D contribution graph was not updated"
+            echo
+            echo "The previous \`$SVG_PATH\` is unchanged. Open the failed step above for the error."
+            echo "Common causes: GitHub rate limiting or markup change (see README troubleshooting)."
+          } >> "$GITHUB_STEP_SUMMARY"
