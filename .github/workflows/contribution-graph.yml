@@ -1,6 +1,6 @@
 name: Update 3D contribution graph
 
-on:
+'on':
   schedule:
     - cron: "17 2 * * *" # every day at 02:17 UTC (off the busy top-of-hour slot)
   workflow_dispatch: # manual runs from the Actions tab
